@@ -7,6 +7,7 @@ This repository contains basic programming problems that i practice during my co
 -Python
 -C++
 -C
+-Java
 ## purpose
 -Strengthen programming fundamentals
 -Improve logical thinking
@@ -14,6 +15,7 @@ This repository contains basic programming problems that i practice during my co
 ## Folder Structure
 -Python/:Python programs
 -Cpp/:C++ programs
+-Java/:Java programs
 ## Author
 "Chandrima Kumari"
 B.tech Cse(AI&DS)
