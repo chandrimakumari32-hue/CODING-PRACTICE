@@ -1,4 +1,4 @@
-// Performing basic operations
+// Performing basic arithematic operations
 
 import java.util.Scanner;
 
@@ -19,6 +19,8 @@ public class practice {
         System.out.println("Division: " + ((double) a / b));
 
         sc.close();
+
+        
     }
 
 }
