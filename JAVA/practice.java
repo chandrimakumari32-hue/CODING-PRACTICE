@@ -32,9 +32,16 @@ time=time%60;
 int sec=time;
 
 System.out.println("Time is : "+hour+"h : "+minute+"m : "+sec+"s");
+
+
+
+// Finding the  Time Period of Simple Pendulum
+System.out.println("Enter the length of the pendulum");
+double length= sc.nextDouble();
+double g=9.8;
+double time=2*3.14*Math.sqrt(length/g);
+System.out.println("The time period of the given pendulum is : " +time);
 sc.close();
-
-
 
     }
 
