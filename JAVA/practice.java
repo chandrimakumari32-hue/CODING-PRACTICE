@@ -39,8 +39,8 @@ System.out.println("Time is : "+hour+"h : "+minute+"m : "+sec+"s");
 System.out.println("Enter the length of the pendulum");
 double length= sc.nextDouble();
 double g=9.8;
-double time=2*3.14*Math.sqrt(length/g);
-System.out.println("The time period of the given pendulum is : " +time);
+double Time=2*3.14*Math.sqrt(length/g);
+System.out.println("The time period of the given pendulum is : " +Time);
 sc.close();
 
     }
