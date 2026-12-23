@@ -22,13 +22,10 @@ public class practice {
 // Reprenting time in seconds into hr,minute and seconds
 System.out.println("Enter Time in seconds to convert");
 int time=sc.nextInt();
-// Time in hour
 int hour=time/3600;
 time=time%3600;
-//Time in minute
 int minute=time/60;
 time=time%60;
-// Time in seconds
 int sec=time;
 
 System.out.println("Time is : "+hour+"h : "+minute+"m : "+sec+"s");
