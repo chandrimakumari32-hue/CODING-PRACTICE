@@ -13,4 +13,20 @@ int temp=firstNumber;
 firstNumber=secondNumber;
 secondNumber=temp;
 System.out.println("Value of  the first number and second nummber after swapping: " +firstNumber+ (" ") +secondNumber);
+
+
+//  CHECKING PALLINDROME
+System.out.println("Enter the number");
+int number=sc.nextInt();
+int originalNumber=number;
+int rev=0;
+while(number!=0){
+int rem=number%10;
+rev =(rev*10)+rem;
+number=number/10;}
+if(rev==originalNumber){
+System.out.println("The given number is number");}
+else{
+System.out.println("The  given number is not pallindrome");}
+
 sc.close();}}
