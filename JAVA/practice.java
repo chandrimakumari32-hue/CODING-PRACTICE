@@ -62,6 +62,24 @@ System.out.println("Your HRA is: " +HRA);
 System.out.println("Your PF is: " +PF);
 System.out.println("Your Gross Payis: " +grossPay);
 System.out.println("Your Net pay is: " +netPay);
+
+// Calculating the  amount including gst and discount
+System.out.println("Enter the printed price of the item");
+double printedPrice=sc.nextDouble();
+// Discount price given by the shopkeeper
+double discountPrice=(10*printedPrice)/100;
+// Remaing amount after discount
+double remaining=printedPrice-discountPrice;
+// Gst paid by the customer
+double GST=(6*remaining)/100;
+// Totall price paid by the  customer
+double totalPrice=remaining+GST;
+System.out.println("Printed price of the item : RS" +printedPrice);
+System.out.println("Price of the item  after 10% discount is: RS" +discountPrice);
+System.out.println("Remaining price of the item after discount : RS" +remaining);
+System.out.println(" 6% GST  amount paid by the customer : RS" +GST);
+System.out.println("Total price of the item paid by the customer after disocunt ang gst : RS" +totalPrice);
+
 sc.close();
 
 
