@@ -38,7 +38,6 @@ double length= sc.nextDouble();
 double g=9.8;
 double Time=2*3.14*Math.sqrt(length/g);
 System.out.println("The time period of the given pendulum is : " +Time);
-sc.close();
 
 // Implementing command line argunets    
 System.out.println("First argument passed"  +args[0]);
@@ -47,6 +46,26 @@ int a1=Integer.parseInt(args[0]);
 int a2=Integer.parseInt(args[1]);
 int c=a1+a2;
 System.out.println("Sum of a1 and a2 is :" +c);
+
+// Calculating Employees DA,HRA,PF, NET PAY AND GROSS PAY
+System.out.println(" Calculating Employees DA,HRA,PF, NET PAY AND GROSS PAY");
+System.out.println("Enter your basic pay");
+double basicPay=sc.nextDouble();
+double DA=(30*basicPay)/100;
+double HRA=(15*basicPay)/100;
+double PF=(12.5*basicPay)/100;
+double grossPay=basicPay+DA+HRA;
+double netPay=grossPay-PF;
+System.out.println("Your basic pay is: " +basicPay);
+System.out.println("Your DA pay is: " +DA);
+System.out.println("Your HRA is: " +HRA);
+System.out.println("Your PF is: " +PF);
+System.out.println("Your Gross Payis: " +grossPay);
+System.out.println("Your Net pay is: " +netPay);
+sc.close();
+
+
+
 }
 
 }
