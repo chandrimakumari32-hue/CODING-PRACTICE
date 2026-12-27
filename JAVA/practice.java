@@ -80,6 +80,24 @@ System.out.println("Remaining price of the item after discount : RS" +remaining)
 System.out.println(" 6% GST  amount paid by the customer : RS" +GST);
 System.out.println("Total price of the item paid by the customer after disocunt ang gst : RS" +totalPrice);
 
+
+//Finding the compound  interset 
+System.out.println("Enter the Principle amount");
+double p=sc.nextDouble();
+System.out.println("Enter rate of interest");
+int r=sc.nextInt();
+System.out.println("Enter the time");
+int t=sc.nextInt();
+ double I1=(p*r)/100;
+double p2=p+I1;
+double I2=(p2*r)/100;
+double p3=p2+I2;
+double I3=(p3*r)/100;
+ double amount=p+I1+I2+I3;
+System.out.println("Interest of 1st year " +I1);
+System.out.println("Interest of 2nd year " +I2);
+System.out.println("Amount after 3rd year " +amount);
+
 sc.close();
 
 
