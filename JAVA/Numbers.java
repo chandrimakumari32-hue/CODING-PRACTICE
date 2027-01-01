@@ -41,4 +41,12 @@ System.out.println("The given number is number");}
 else{
 System.out.println("The  given number is not pallindrome");}
 
+// Finding the factorial using for loop;
+System.out.println("Enter the number to find the factorial");
+int n=sc.nextInt();
+long fact=1;
+for(int i=1;i<=n;i++){
+fact=fact*i;}
+System.out.println("Fcatorial of " +n+ "=" +fact);
+
 sc.close();}}
